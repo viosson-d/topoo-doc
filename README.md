@@ -1,23 +1,19 @@
 # Topoo Doc
 
-Open-core module of **Topoo**.
+Topoo Doc provides structured document primitives for writing, reading, and review workflows.
 
-## Positioning
-This repository is a public, reusable module.
-
-The integrated runtime remains in private repo: [`viosson-d/topoo`](https://github.com/viosson-d/topoo).
-
-## Open vs Closed Boundary
-Open in this repo:
-- document structures and schemas
-- editor/reader primitives
+## Scope
+- document block structures
+- editor/reader UI primitives
+- metadata and document state helpers
 - local mock workspace examples
 
-Closed in private `topoo`:
-- multi-tenant user/account system
-- permission policy and org governance runtime
-- billing/subscription logic
-- production orchestration and private connectors
+## Development
+```bash
+# clone
+# install dependencies
+# run local dev
+```
 
 ## Status
-Scaffold repository created for phased public release.
+Early-stage module. APIs may change.
